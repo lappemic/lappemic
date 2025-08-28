@@ -17,7 +17,6 @@ I love being outdoor and do something, be it cycling, running, or climbing. Thes
 #### Connect with me
 
 * 🌐 [My Website](https://michaelscheiwiller.com?ref=githubReadme)
-* 🐦 [Twitter/X](https://twitter.com/mischeiwiller)
 * 💼 [LinkedIn](https://www.linkedin.com/in/michael-scheiwiller-72086a1a0/)
 
 
